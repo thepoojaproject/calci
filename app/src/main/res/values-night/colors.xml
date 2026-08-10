@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_app">#121212</color>
+    <color name="surface_card">#1E1E1E</color>
+    <color name="display_bg">#1A1A1A</color>
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="btn_number_bg">#2A2A2A</color>
+    <color name="btn_operator_bg">#3A2A20</color>
+    <color name="btn_operator_text">#FF8A5C</color>
+    <color name="btn_function_bg">#2E2E2E</color>
+    <color name="btn_function_text">#D0D0D0</color>
+    <color name="input_bg">#252525</color>
+    <color name="divider">#333333</color>
+</resources>

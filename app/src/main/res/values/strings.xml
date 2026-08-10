@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neelam Calculator</string>
+
+    <string name="login_title">Neelam Calculator</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_username">User ID</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="error_empty_fields">Please enter both ID and password</string>
+    <string name="error_invalid_credentials">Invalid ID or password</string>
+
+    <string name="menu_logout">Logout</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_message">Are you sure you want to logout?</string>
+    <string name="action_yes">Yes</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="cd_show_password">Show or hide password</string>
+</resources>

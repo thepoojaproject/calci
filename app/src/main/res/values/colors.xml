@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF6B35</color>
+    <color name="brand_primary_dark">#E85A2A</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error_red">#E53935</color>
+    <color name="btn_equals_text">#FFFFFF</color>
+
+    <!-- Semantic, day/night aware colors (default = light mode) -->
+    <color name="bg_app">#F5F6FA</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="display_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#7A7A7A</color>
+    <color name="btn_number_bg">#FFFFFF</color>
+    <color name="btn_operator_bg">#FFEDE4</color>
+    <color name="btn_operator_text">#FF6B35</color>
+    <color name="btn_function_bg">#E8EAF0</color>
+    <color name="btn_function_text">#4A4A4A</color>
+    <color name="input_bg">#F0F1F5</color>
+    <color name="divider">#E3E5EC</color>
+</resources>
